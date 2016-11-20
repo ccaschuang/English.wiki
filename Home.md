@@ -1,0 +1,3 @@
+Welcome to the English wiki!
+
+Trying to log everything I learned before...
